@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://prynskaf.netlify.app
+Host: https://princekyei.netlify.app
 
 # Sitemaps
-Sitemap: https://prynskaf.netlify.app/sitemap.xml
+Sitemap: https://princekyei.netlify.app/sitemap.xml

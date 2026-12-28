@@ -38,7 +38,7 @@ Roadmap to make the portfolio feel more premium, scalable, and founder-focused.
 
 - [x] **Section transitions** — Subtle gradient dividers between sections
 - [x] **Consistent card system** — Case study + project cards share pill/meta patterns
-- [ ] **Code Notebook launch** — Update when live: remove coming-soon, add link + screenshot
+- [x] **Code Notebook launch** — Update when live: remove coming-soon, add link + screenshot
 
 ---
 

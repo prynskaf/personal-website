@@ -1,68 +1,55 @@
-import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+import { FiArrowUpRight } from 'react-icons/fi';
 import { cvWiserCaseStudy } from '@/app/content/cvWiser';
-import './CvWiserCaseStudy.scss';
+import styles from './CvWiserCaseStudy.module.scss';
 
-const CvWiserCaseStudy = () => {
-  const { title, badge, tagline, url, signupUrl, image, problem, solution, role, metrics, technologies } =
-    cvWiserCaseStudy;
+export default function CvWiserCaseStudy() {
+  const { title, tagline, url, signupUrl, image, problem, solution, role, technologies } = cvWiserCaseStudy;
+  const story = [
+    { heading: 'Problem', text: problem },
+    { heading: 'Solution', text: solution },
+    { heading: 'My role', text: role },
+  ];
 
   return (
-    <article className="case-study">
-      <div className="case-study__header">
-        <span className="case-study__badge">{badge}</span>
-        <h3 className="case-study__title">{title}</h3>
-        <p className="case-study__tagline">{tagline}</p>
-      </div>
+    <section id="SaaS" className="container">
+      <article className={styles.panel}>
+        <div className={styles.feature}>
+          <div>
+            <h2 className={styles.title}>{title}</h2>
+            <p className={styles.tagline}>{tagline}</p>
+            <div className={styles.actions}>
+              <a href={url} className="btn btn--light" target="_blank" rel="noopener noreferrer">
+                Visit product
+                <FiArrowUpRight aria-hidden />
+              </a>
+              <a href={signupUrl} className="btn btn--ghost-light" target="_blank" rel="noopener noreferrer">
+                Start free
+              </a>
+            </div>
+          </div>
 
-      <ul className="case-study__metrics" aria-label="Product highlights">
-        {metrics.map(({ value, label }) => (
-          <li key={label} className="case-study__metric">
-            <span className="case-study__metric-value">{value}</span>
-            <span className="case-study__metric-label">{label}</span>
-          </li>
-        ))}
-      </ul>
-
-      <div className="case-study__grid">
-        <div className="case-study__story">
-          <div className="case-study__block">
-            <h4>Problem</h4>
-            <p>{problem}</p>
-          </div>
-          <div className="case-study__block">
-            <h4>Solution</h4>
-            <p>{solution}</p>
-          </div>
-          <div className="case-study__block">
-            <h4>My Role</h4>
-            <p>{role}</p>
-          </div>
-          <ul className="case-study__tech">
-            {technologies.map((tech) => (
-              <li key={tech}>{tech}</li>
-            ))}
-          </ul>
+          <Image
+            className={styles.shot}
+            src={image}
+            alt="CVWiser home page showing a tailored CV with an estimated ATS match of 85%"
+            width={1652}
+            height={893}
+            sizes="(max-width: 860px) 85vw, 580px"
+            priority
+          />
         </div>
 
-        <div className="case-study__visual">
-          <Link href={url} target="_blank" rel="noopener noreferrer" aria-label="View CVWiser product">
-            <Image src={image} alt="CVWiser product preview" width={600} height={324} priority />
-          </Link>
+        <div className={styles.story}>
+          {story.map(({ heading, text }) => (
+            <div key={heading}>
+              <h3>{heading}</h3>
+              <p>{text}</p>
+            </div>
+          ))}
         </div>
-      </div>
-
-      <div className="case-study__actions">
-        <Link href={url} className="case-study__cta case-study__cta--primary" target="_blank" rel="noopener noreferrer">
-          Visit Product
-        </Link>
-        <Link href={signupUrl} className="case-study__cta case-study__cta--secondary" target="_blank" rel="noopener noreferrer">
-          Start Free
-        </Link>
-      </div>
-    </article>
+        <p className={styles.tech}>Built with {technologies.join(', ')}</p>
+      </article>
+    </section>
   );
-};
-
-export default CvWiserCaseStudy;
+}

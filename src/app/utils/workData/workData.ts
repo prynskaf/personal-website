@@ -1,6 +1,7 @@
 export type WorkExperience = {
   id: number;
   company: string;
+  location?: string;
   role: string;
   period: string;
   link?: string;
@@ -11,7 +12,7 @@ export const workData: WorkExperience[] = [
   {
     id: 5,
     company: "CVWiser",
-    role: "FOUNDER & DEVELOPER",
+    role: "Founder and developer",
     period: "2026 - Present",
     link: "https://cvwiser.com/",
     achievements: [
@@ -22,8 +23,9 @@ export const workData: WorkExperience[] = [
   },
   {
     id: 1,
-    company: "BeCode [Brussels]",
-    role: "JUNIOR WEB DEVELOPER",
+    company: "BeCode",
+    location: "Brussels",
+    role: "Junior web developer",
     period: "May 2023 - November 2023",
     link: "https://becode.org",
     achievements: [
@@ -33,8 +35,9 @@ export const workData: WorkExperience[] = [
   },
   {
     id: 2,
-    company: "Walter Clayton Dev [Brussels]",
-    role: "FULL STACK DEVELOPER INTERNSHIP",
+    company: "Walter Clayton Dev",
+    location: "Brussels",
+    role: "Full stack developer internship",
     period: "January - March 2024",
     link: "https://www.walterclayton.com/",
     achievements: [
@@ -45,8 +48,9 @@ export const workData: WorkExperience[] = [
   },
   {
     id: 3,
-    company: "PRO ADVISOR GROUP [REMOTE]",
-    role: "SOFTWARE DEVELOPER",
+    company: "Pro Advisor Group",
+    location: "Remote",
+    role: "Software developer",
     period: "May 2024 - Present",
     link: "http://www.proadvisor-group.com/",
     achievements: [
@@ -58,8 +62,9 @@ export const workData: WorkExperience[] = [
   },
   {
     id: 4,
-    company: "BELGIAN CALL CENTER [HYBRID]",
-    role: "FULL STACK DEVELOPER",
+    company: "Belgian Call Center",
+    location: "Hybrid",
+    role: "Full stack developer",
     period: "September 2024 - March 2025",
     link: "http://www.belgiecallenter.com/",
     achievements: [

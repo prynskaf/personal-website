@@ -26,6 +26,7 @@ export const projects: ProjectItem[] = [
   },
   {
     title: 'Shopper',
+    hidden: true,
     type: 'Featured Project',
     description: 'Full-stack e-commerce app with product browsing, cart management, and Stripe checkout.',
     highlights: [
@@ -43,6 +44,7 @@ export const projects: ProjectItem[] = [
   },
   {
     title: 'SocialConnect',
+    hidden: true,
     type: 'Featured Project',
     description: 'Social platform for posting updates and community engagement with secure authentication.',
     highlights: [

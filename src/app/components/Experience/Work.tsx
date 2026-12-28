@@ -1,61 +1,39 @@
-'use client';
-import React, { useState } from 'react';
-import './Work.scss';
-import Link from 'next/link';
 import { workData } from '@/app/utils/workData/workData';
-import SectionHeading from '../SectionHeading/SectionHeading';
+import styles from './Work.module.scss';
 
-const Experience: React.FC = () => {
-  const sortedWorkData = [...workData].sort((a, b) => b.id - a.id);
-  const [selectedCompany, setSelectedCompany] = useState<number>(sortedWorkData[0].id);
+const jobs = [...workData].sort((a, b) => b.id - a.id);
 
-  const selectedExperience = workData.find(work => work.id === selectedCompany);
-
+export default function Experience() {
   return (
-    <section id='Experience' className="work-section">
-      <SectionHeading number="02." title="Where I've Worked" />
-
-      <div className="work-content">
-        <div className="companies-list" role="tablist" aria-label="Work history">
-          {sortedWorkData.map((work) => (
-            <button
-              key={work.id}
-              type="button"
-              role="tab"
-              aria-selected={selectedCompany === work.id}
-              className={`company-item ${selectedCompany === work.id ? 'active' : ''}`}
-              onClick={() => setSelectedCompany(work.id)}
-            >
-              {work.company}
-            </button>
-          ))}
-        </div>
-
-        {selectedExperience && (
-          <div className="experience-details" role="tabpanel">
-            <div className="experience-item">
-              <h3 className="role">
-                {selectedExperience.role}
-                <br />
-                <Link className="link-underline" href={selectedExperience.link || '#'} target="_blank" rel="noopener noreferrer">
-                  {`@${selectedExperience.company}`}
-                </Link>
-              </h3>
-              <p className="period">{selectedExperience.period}</p>
-              <ul className="achievements">
-                {selectedExperience.achievements.map((achievement, idx) => (
-                  <li key={idx}>
-                    <span className="bullet">▹</span>
-                    {achievement}
-                  </li>
+    <section id="Experience" className="container section">
+      <h2 className="section-title">Where I&apos;ve worked</h2>
+      <ol className={styles.list}>
+        {jobs.map(({ id, company, location, role, period, link, achievements }) => (
+          <li key={id} className={styles.job}>
+            <div className={styles.meta}>
+              <p>{period}</p>
+              {location && <p>{location}</p>}
+            </div>
+            <div>
+              <h3 className={styles.role}>{role}</h3>
+              <p className={styles.company}>
+                {link ? (
+                  <a className="text-link" href={link} target="_blank" rel="noopener noreferrer">
+                    {company}
+                  </a>
+                ) : (
+                  company
+                )}
+              </p>
+              <ul className={styles.achievements}>
+                {achievements.map((achievement) => (
+                  <li key={achievement}>{achievement}</li>
                 ))}
               </ul>
             </div>
-          </div>
-        )}
-      </div>
+          </li>
+        ))}
+      </ol>
     </section>
   );
-};
-
-export default Experience;
+}

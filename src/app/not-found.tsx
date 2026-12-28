@@ -1,13 +1,13 @@
-import Button from './components/Button/Button';
+import Link from 'next/link';
 
-const NotFound = () => {
+export default function NotFound() {
   return (
-    <div className="flex flex-col items-center justify-center min-h-[80vh] text-[#8892b0]">
-      <h1 className="text-[#64ffda] text-9xl font-bold">404</h1>
-      <h2 className="text-4xl mt-4 mb-8">Page Not Found</h2>
-      <Button href="/">GO Home</Button>
-    </div>
+    <main id="main" className="container flex min-h-[75vh] flex-col items-start justify-center gap-6">
+      <h1 className="text-5xl md:text-7xl">Page not found</h1>
+      <p>This page doesn&apos;t exist or has moved.</p>
+      <Link href="/" className="btn btn--primary">
+        Back to home
+      </Link>
+    </main>
   );
-};
-
-export default NotFound;
+}

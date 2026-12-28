@@ -8,6 +8,10 @@ export interface ProjectItem {
   code?: string;
   comingSoon?: boolean;
   featured?: boolean;
+  /** Keeps the entry in the data but off every page, e.g. while its site is down. */
+  hidden?: boolean;
+  /** Short note shown on the card in place of role and year. */
+  note?: string;
   role?: string;
   status?: string;
   year?: string;
@@ -42,19 +46,20 @@ export const saasProjects: ProjectItem[] = [
   },
   {
     title: 'Code Notebook',
-    type: 'SaaS · Coming Soon',
+    type: 'SaaS · Launched',
     description:
-      'Developer notebook with rich text editing, Monaco syntax highlighting, and organized note-taking.',
+      'A developer notebook that keeps your explanation and your code in one place, private and searchable.',
     highlights: [
-      'Monaco Editor for code blocks',
-      'Rich text + structured notes',
-      'Built for daily developer workflows',
+      'Monaco editor with 35+ snippet languages',
+      'AI explanations for any snippet',
+      'Tags, fuzzy search, and a VS Code extension',
     ],
     technologies: ['Next.js', 'TypeScript', 'MongoDB', 'Express.js', 'Zustand'],
     image: '/Notebook.png',
-    comingSoon: true,
+    webkitURL: 'https://codenotebook.dev/',
+    note: 'Free v1, still building',
     role: 'Founder',
-    status: 'In Development',
+    status: 'Live, still building',
     year: '2025',
   },
 ];

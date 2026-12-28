@@ -3,96 +3,175 @@
 @tailwind utilities;
 
 :root {
-  --font-mono: var(--font-geist-mono), 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', monospace;
-  --lightest-slate: #ccd6f6;
-  --slate: #8892b0;
-  --green: #64ffda;
-  --navy: #0a192f;
-  --light-navy: #112240;
-  --nav-height: 56px;
+  --bg: #f5f6f9;
+  --surface: #ffffff;
+  --ink: #0e1424;
+  --muted: #535c70;
+  --line: #dadfe8;
+  --accent: #1f4fe0;
+  --accent-dark: #173db3;
+  --night: #080920;
+  --night-muted: #b3b7d6;
+  --night-line: rgba(255, 255, 255, 0.16);
+  --nav-height: 68px;
+  --section-space: clamp(72px, 10vw, 136px);
+  --radius: 12px;
 }
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 16px);
 }
 
 body {
-  background-color: var(--navy);
-  background-image:
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(100, 255, 218, 0.08), transparent),
-    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(100, 255, 218, 0.04), transparent);
+  background: var(--bg);
+  color: var(--ink);
   font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
   min-height: 100vh;
-  padding-top: var(--nav-height);
 }
 
-html, body {
-  overflow-x: clip;
+h1,
+h2,
+h3 {
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
 }
 
 :focus-visible {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
+  border-radius: 4px;
 }
 
-.home-wrapper {
+.container {
   width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  contain: layout paint;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 40px);
 }
 
-.home-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  min-width: 0;
-  box-sizing: border-box;
+.section {
+  padding-top: var(--section-space);
+}
 
-  &:not(:last-child)::after {
-    content: '';
-    display: block;
-    width: min(100%, 1000px);
-    height: 1px;
-    margin: 40px auto 0;
-    background: linear-gradient(
-      90deg,
-      transparent,
-      rgba(100, 255, 218, 0.15) 20%,
-      rgba(100, 255, 218, 0.15) 80%,
-      transparent
-    );
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: clamp(28px, 4vw, 52px);
+}
+
+.text-link {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.text-link:hover {
+  color: var(--accent-dark);
+  text-decoration-thickness: 2px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: var(--accent-dark);
+}
+
+.btn--secondary {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn--secondary:hover {
+  border-color: var(--ink);
+}
+
+.btn--light {
+  background: #fff;
+  color: var(--night);
+}
+
+.btn--light:hover {
+  background: #dfe5ff;
+}
+
+.btn--ghost-light {
+  border-color: var(--night-line);
+  color: #fff;
+}
+
+.btn--ghost-light:hover {
+  border-color: #fff;
+}
+
+.btn--small {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 0.9375rem;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
-}
 
-.link-underline {
-  color: var(--green);
-  position: relative;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.link-underline:hover {
-  color: rgb(80, 230, 200);
-}
-
-.link-underline::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -2px;
-  width: 0%;
-  height: 2px;
-  background-color: var(--green);
-  transition: width 0.3s ease;
-}
-
-.link-underline:hover::after {
-  width: 100%;
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

@@ -1,0 +1,52 @@
+.job {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+  gap: 12px clamp(24px, 4vw, 56px);
+  padding-block: clamp(28px, 3.5vw, 44px);
+  border-top: 1px solid var(--line);
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+
+  @media (max-width: 760px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+
+  @media (max-width: 760px) {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 0.9375rem;
+  }
+}
+
+.role {
+  font-size: clamp(1.375rem, 2.2vw, 1.625rem);
+}
+
+.company {
+  margin-top: 6px;
+}
+
+.achievements {
+  max-width: 68ch;
+  margin-top: 16px;
+  padding-left: 1.1rem;
+  list-style: disc;
+  color: var(--muted);
+
+  li + li {
+    margin-top: 8px;
+  }
+
+  li::marker {
+    color: var(--accent);
+  }
+}

@@ -1,89 +1,50 @@
 .archive {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 100px 20px;
-  
-    h1 {
-      color: #ccd6f6;
-      font-size: clamp(40px, 5vw, 60px);
-      margin-bottom: 10px;
-    }
-  
-    h2 {
-      color: #64ffda;
-      font-family: monospace;
-      font-size: clamp(16px, 3vw, 20px);
-      margin-bottom: 40px;
-    }
+  min-height: 75vh;
+  padding-block: clamp(48px, 8vw, 104px);
+}
+
+.title {
+  margin-bottom: clamp(28px, 4vw, 52px);
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.table {
+  width: 100%;
+  text-align: left;
+
+  th,
+  td {
+    padding: 18px 24px 18px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: baseline;
   }
-  
-  .tableContainer {
-    overflow-x: auto;
+
+  td {
+    color: var(--muted);
   }
-  
-  .table {
-    width: 100%;
-    border-collapse: collapse;
-    color: #8892b0;
-    font-family: monospace;
-    font-size: 14px;
-  
-    th {
-      padding: 20px 10px;
-      text-align: left;
-      color: #ccd6f6;
-      white-space: nowrap;
-    }
-  
-    td {
-      padding: 15px 10px;
-      border-bottom: 1px solid #1d2d50;
-      white-space: nowrap;
-    }
-  
-    tr {
-      &:hover {
-        background-color: rgba(100, 255, 218, 0.05);
-        
-        .title {
-          color: #64ffda;
-        }
-      }
-    }
+
+  thead th {
+    padding-block: 10px;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    font-weight: 500;
   }
-  
-  .year {
-    color: #64ffda;
+
+  tbody th {
+    font-size: 1.1875rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
   }
-  
-  .title {
-    color: #ccd6f6;
-    font-family: system-ui;
-    transition: color 0.2s;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+@media (max-width: 760px) {
+  .wide {
+    display: none;
   }
-  
-  .links {
-    display: flex;
-    gap: 15px;
-  
-    a {
-      color: #a8b2d1;
-      font-size: 18px;
-      
-      &:hover {
-        color: #64ffda;
-      }
-    }
-  }
-  
-  @media (max-width: 768px) {
-    .hide_mobile {
-      display: none;
-    }
-  
-    .table {
-      th, td {
-        padding: 15px 10px;
-      }
-    }
-  }
+}

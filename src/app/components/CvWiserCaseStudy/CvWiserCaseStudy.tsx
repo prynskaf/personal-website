@@ -47,8 +47,8 @@ const CvWiserCaseStudy = () => {
         </div>
 
         <div className="case-study__visual">
-          <Link href={url} target="_blank" rel="noopener noreferrer" aria-label="View CV Wiser product">
-            <Image src={image} alt="CV Wiser product preview" width={600} height={400} priority />
+          <Link href={url} target="_blank" rel="noopener noreferrer" aria-label="View CVWiser product">
+            <Image src={image} alt="CVWiser product preview" width={600} height={324} priority />
           </Link>
         </div>
       </div>

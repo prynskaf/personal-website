@@ -50,8 +50,8 @@ export default function Footer() {
           <Link href="https://github.com/prynskaf/personal-website" target="_blank" rel="noopener noreferrer">
             <span>Designed & Built by Prince Kyei</span>
             <div className={styles.footer__stats}>
-              <span><GoStar /> {githubInfo ? githubInfo.stars : '—'}</span>
-              <span><GoRepoForked /> {githubInfo ? githubInfo.forks : '—'}</span>
+              <span><GoStar /> {githubInfo ? githubInfo.stars : '-'}</span>
+              <span><GoRepoForked /> {githubInfo ? githubInfo.forks : '-'}</span>
             </div>
           </Link>
         </div>

@@ -50,9 +50,9 @@ const Intro = () => {
           <p>
             Currently shipping{' '}
             <Link className="link-underline" href={CV_WISER_URL} target="_blank" rel="noopener noreferrer">
-              CV Wiser
+              CVWiser
             </Link>
-            {' '}— tailored CVs, cover letters, ATS scoring, and application tracking for job seekers.
+            : tailored CVs, cover letters, ATS scoring, and application tracking for job seekers.
           </p>
         </motion.div>
 
@@ -63,7 +63,7 @@ const Intro = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            View CV Wiser
+            View CVWiser
             <span className="intro-cta__icon" aria-hidden="true">
               <MdOutlineOpenInNew />
             </span>

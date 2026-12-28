@@ -8,7 +8,7 @@ import { SITE_EMAIL, GITHUB_URL, CV_WISER_URL } from '@/app/utils/siteConfig';
 
 const contactLinks = [
   { href: `mailto:${SITE_EMAIL}`, icon: FiMail, label: 'Email me' },
-  { href: CV_WISER_URL, icon: FiGlobe, label: 'Visit CV Wiser' },
+  { href: CV_WISER_URL, icon: FiGlobe, label: 'Visit CVWiser' },
   { href: GITHUB_URL, icon: FiGithub, label: 'View GitHub profile' },
 ];
 

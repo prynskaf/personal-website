@@ -16,10 +16,10 @@ export interface ProjectItem {
 
 export const saasProjects: ProjectItem[] = [
   {
-    title: 'CV Wiser',
+    title: 'CVWiser',
     type: 'SaaS · Launched',
     description:
-      'AI-powered job application platform — tailored CVs, cover letters, ATS scoring, and application tracking.',
+      'AI-powered job application platform: tailored CVs, cover letters, ATS scoring, and application tracking.',
     highlights: [
       'One profile, unlimited tailored applications',
       'ATS match score with actionable feedback',
@@ -33,7 +33,7 @@ export const saasProjects: ProjectItem[] = [
       'Stripe',
       'Tailwind CSS',
     ],
-    image: '/cv-generator.png',
+    image: '/cvwiser.png',
     webkitURL: 'https://cvwiser.com/',
     featured: true,
     role: 'Founder',

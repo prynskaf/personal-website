@@ -42,7 +42,7 @@ const About = () => {
           <p>
             Currently, I&apos;m building{' '}
             <Link className='link-underline' href={CV_WISER_URL} target="_blank" rel="noopener noreferrer">
-              CV Wiser
+              CVWiser
             </Link>
             , my own SaaS product, while continuing to improve my skills.
           </p>
@@ -75,10 +75,10 @@ const About = () => {
       <div className='image-wrapper'>
         <Image
           className='about-image'
-          src='/prince.jpg'
+          src='/prince-kyei.jpg'
           alt='Portrait of Prince Kyei, Frontend Developer & SaaS Founder'
           width={500}
-          height={300}
+          height={500}
         />
       </div>
     </section>

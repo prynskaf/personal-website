@@ -107,7 +107,7 @@ const Navbar: React.FC = () => {
 
   return (
     <header className={`Navbar-wrapper ${isScrolled ? 'scrolled' : ''}`} suppressHydrationWarning>
-      <Link href="/" className="Navbar-logo" aria-label="Prince Kyei — Home">
+      <Link href="/" className="Navbar-logo" aria-label="Prince Kyei, Home">
         <span className="Navbar-logo__initial">P</span>
         <span className="Navbar-logo__divider" aria-hidden="true" />
         <span className="Navbar-logo__initial Navbar-logo__initial--muted">K</span>

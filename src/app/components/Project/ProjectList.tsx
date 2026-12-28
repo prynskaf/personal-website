@@ -72,7 +72,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ projects }) => {
 
           <div className="project-image">
             {project.comingSoon ? (
-              <div className="project-image-static" aria-label={`${project.title} — coming soon`}>
+              <div className="project-image-static" aria-label={`${project.title} (coming soon)`}>
                 <Image src={project.image} alt={project.title} width={500} height={500} />
                 <span className="project-view-label project-view-label--soon">Coming Soon</span>
               </div>

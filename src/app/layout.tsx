@@ -3,6 +3,7 @@ import { Geist } from "next/font/google";
 import "./globals.css";
 import Footer from "./components/Footer/Footer";
 import Navbar from "./components/Navbar/Navbar";
+import { SITE_URL } from "./utils/siteConfig";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -10,6 +11,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Prince Kyei | Founder @ CVWiser · Frontend Engineer",
   description:
     "Prince Kyei, founder of CVWiser and frontend engineer building AI-powered SaaS with React, Next.js, and TypeScript.",
@@ -17,9 +19,12 @@ export const metadata: Metadata = {
     title: "Prince Kyei | Founder @ CVWiser",
     description:
       "Building CVWiser: AI-tailored CVs, cover letters, and ATS scoring for job seekers.",
-    url: "https://cvwiser.com",
+    url: "/",
     siteName: "Prince Kyei Portfolio",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
   verification: {
     google: "Mhleg92J0NHVVgBwHWJ1yvWoE0CKLlKrAC7YMQSIYPc",

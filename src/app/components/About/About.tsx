@@ -35,7 +35,7 @@ const About = () => {
           <p>
             I&apos;ve worked on platforms including a{' '}
             <Link className='link-underline' href='https://www.afitpilot.com/' target="_blank" rel="noopener noreferrer">
-              real estate application
+              fitness coaching platform
             </Link>
             {' '}and AI-powered tools, focusing on performance, usability, and scalable UI architecture.
           </p>

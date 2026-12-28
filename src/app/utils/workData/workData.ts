@@ -48,13 +48,13 @@ export const workData: WorkExperience[] = [
   },
   {
     id: 3,
-    company: "Pro Advisor Group",
+    company: "Raremins (formerly Pro Advisor Group)",
     location: "Remote",
     role: "Software developer",
     period: "May 2024 - Present",
-    link: "http://www.proadvisor-group.com/",
+    link: "https://raremins.com/",
     achievements: [
-      "Following successful completion of the internship, promoted to freelance developer role. Awaiting next project phase while actively seeking new opportunities to grow professionally and contribute to diverse work environments.",
+      "Promoted to freelance developer after completing the internship.",
       "Demonstrated initiative and strong technical skills that led to early promotion from intern to freelancer.",
       "Supported initial development of a real estate platform using Next.js, TypeScript, and Node.js.",
       "Built scalable frontend components and contributed to performance optimization during the internship phase."

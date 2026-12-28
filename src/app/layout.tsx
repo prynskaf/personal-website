@@ -24,9 +24,6 @@ export const metadata: Metadata = {
   verification: {
     google: "Mhleg92J0NHVVgBwHWJ1yvWoE0CKLlKrAC7YMQSIYPc",
   },
-  icons: {
-    icon: "/logopk.png",
-  },
 };
 
 export default function RootLayout({

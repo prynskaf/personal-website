@@ -35,14 +35,14 @@ const About = () => {
           <p>
             I&apos;ve worked on platforms including a{' '}
             <Link className='link-underline' href='https://www.afitpilot.com/' target="_blank" rel="noopener noreferrer">
-              real estate application
+              fitness coaching platform
             </Link>
             {' '}and AI-powered tools, focusing on performance, usability, and scalable UI architecture.
           </p>
           <p>
             Currently, I&apos;m building{' '}
             <Link className='link-underline' href={CV_WISER_URL} target="_blank" rel="noopener noreferrer">
-              CV Wiser
+              CVWiser
             </Link>
             , my own SaaS product, while continuing to improve my skills.
           </p>
@@ -75,10 +75,10 @@ const About = () => {
       <div className='image-wrapper'>
         <Image
           className='about-image'
-          src='/prince.jpg'
+          src='/prince-kyei.jpg'
           alt='Portrait of Prince Kyei, Frontend Developer & SaaS Founder'
           width={500}
-          height={300}
+          height={500}
         />
       </div>
     </section>

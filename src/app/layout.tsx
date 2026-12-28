@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Prince Kyei | Founder @ CV Wiser · Frontend Engineer",
+  title: "Prince Kyei | Founder @ CVWiser · Frontend Engineer",
   description:
-    "Prince Kyei — Founder of CV Wiser and frontend engineer building AI-powered SaaS with React, Next.js, and TypeScript.",
+    "Prince Kyei, founder of CVWiser and frontend engineer building AI-powered SaaS with React, Next.js, and TypeScript.",
   openGraph: {
-    title: "Prince Kyei | Founder @ CV Wiser",
+    title: "Prince Kyei | Founder @ CVWiser",
     description:
-      "Building CV Wiser — AI-tailored CVs, cover letters, and ATS scoring for job seekers.",
+      "Building CVWiser: AI-tailored CVs, cover letters, and ATS scoring for job seekers.",
     url: "https://cvwiser.com",
     siteName: "Prince Kyei Portfolio",
     type: "website",

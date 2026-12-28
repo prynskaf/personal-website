@@ -54,7 +54,6 @@ export const workData: WorkExperience[] = [
     period: "May 2024 - Present",
     link: "https://raremins.com/",
     achievements: [
-      "Promoted to freelance developer after completing the internship.",
       "Demonstrated initiative and strong technical skills that led to early promotion from intern to freelancer.",
       "Supported initial development of a real estate platform using Next.js, TypeScript, and Node.js.",
       "Built scalable frontend components and contributed to performance optimization during the internship phase."
